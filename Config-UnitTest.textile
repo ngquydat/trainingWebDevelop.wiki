@@ -1,5 +1,3 @@
-h1. Config UnitTest
-
 # download and install phpunit6
 ## download https://phar.phpunit.de/phpunit-6.phar
 ## copy to _C:\xampp\php_
