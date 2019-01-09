@@ -13,16 +13,16 @@ For Advance
 - [ ] Online/offline labels
 
 # SUPER CHAT
-- [x] init angularjs e2ddd93
-- [x] create basic views fce33d5
-- [x] add setting mongodb 75da438
-- [x] feature regist newUser 668190f
-- [x] feature login c58c4d4
-- [x] feature show userList 504339f
-- [x] feature show friendList 2529533
-- [x] feature group message a6cd2e7
-- [x] feature private message  c213963
-- [x] feature chatbox history  1172b86
+- [x] init angularjs [e2ddd93](https://github.com/ngquydat/trainingWebDevelop/commit/e2ddd93)
+- [x] create basic views [fce33d5](https://github.com/ngquydat/trainingWebDevelop/commit/fce33d5)
+- [x] add setting mongodb [75da438](https://github.com/ngquydat/trainingWebDevelop/commit/75da438)
+- [x] feature regist newUser [668190f](https://github.com/ngquydat/trainingWebDevelop/commit/668190f)
+- [x] feature login [c58c4d4](https://github.com/ngquydat/trainingWebDevelop/commit/c58c4d4)
+- [x] feature show userList [504339f](https://github.com/ngquydat/trainingWebDevelop/commit/504339f)
+- [x] feature show friendList [2529533](https://github.com/ngquydat/trainingWebDevelop/commit/2529533)
+- [x] feature group message [a6cd2e7](https://github.com/ngquydat/trainingWebDevelop/commit/a6cd2e7)
+- [x] feature private message  [c213963](https://github.com/ngquydat/trainingWebDevelop/commit/c213963)
+- [x] feature chatbox history  [1172b86](https://github.com/ngquydat/trainingWebDevelop/commit/1172b86)
 - [ ] feature make friend
 # SETTING MONGODB
 ```php
