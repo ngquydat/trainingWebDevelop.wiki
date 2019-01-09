@@ -1,4 +1,6 @@
-# SIMPLE CHAT
+https://github.com/ngquydat/trainingWebDevelop/pull/2
+
+### SIMPLE CHAT
 - [x] First App - Hello world
 - [x] Create user for each tab of browser
 - [ ] Show connected users list
@@ -12,7 +14,7 @@ For Advance
 - [ ] History of all the conversations
 - [ ] Online/offline labels
 
-# SUPER CHAT
+### SUPER CHAT
 - [x] init angularjs [e2ddd93](https://github.com/ngquydat/trainingWebDevelop/commit/e2ddd93)
 - [x] create basic views [fce33d5](https://github.com/ngquydat/trainingWebDevelop/commit/fce33d5)
 - [x] add setting mongodb [75da438](https://github.com/ngquydat/trainingWebDevelop/commit/75da438)
@@ -24,7 +26,7 @@ For Advance
 - [x] feature private message  [c213963](https://github.com/ngquydat/trainingWebDevelop/commit/c213963)
 - [x] feature chatbox history  [1172b86](https://github.com/ngquydat/trainingWebDevelop/commit/1172b86)
 - [ ] feature make friend
-# SETTING MONGODB
+### SETTING MONGODB
 ```php
 db = module.exports;
 db.user=mongoose.model('User',new Schema({
@@ -46,7 +48,7 @@ db.messages.find({$or:[{sender:user1,receiver:user2},{sender:user2,receiver:user
     // do something
 });
 ```
-# USAGE
+### USAGE
 1. install git bash ([on windows](https://git-scm.com/download/win))
 mở git bash và thực hiện các bước tiếp theo bên dưới
 2. clone code
