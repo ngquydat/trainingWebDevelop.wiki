@@ -1,4 +1,4 @@
-h1. VN Config UnitTest
+h1. Config UnitTest
 
 # download and install phpunit6
 ## download https://phar.phpunit.de/phpunit-6.phar
@@ -38,7 +38,7 @@ _*php.ini*_
 # Stop/Start Apache
 # download and install *_ci-phpunit-test_* for codeigniter
 ## download https://github.com/kenjis/ci-phpunit-test/releases/tag/v0.16.1
-## extract and copy folder application/tests into _c\xampp\htdocs\kizuna\application\_
+## extract and copy folder application/tests into _c\xampp\htdocs\project_dir\application\_
 ## edit config
 _*application/test/Bootstrap.php*_
 ```diff
@@ -60,5 +60,5 @@ _*application/libraries/session/MY_Session.php*_
 + }
 ```
 # run command 
-<pre>cd \drives\c\xampp\htdocs\kizuna\application\tests
+<pre>cd \drives\c\xampp\htdocs\project_dir\application\tests
 phpunit --stderr libraries/logic/app/user/LogicMyPage_test.php
