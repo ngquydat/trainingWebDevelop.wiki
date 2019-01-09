@@ -1,0 +1,64 @@
+h1. VN Config UnitTest
+
+# download and install phpunit6
+## download https://phar.phpunit.de/phpunit-6.phar
+## copy to _C:\xampp\php_
+## edit _C:\xampp\php\phpunit.bat_
+```diff
+- "%PHPBIN%" "C:\xampp\php\phpunit" %*
++ "%PHPBIN%" "C:\xampp\php\phpunit-6.5.13.phar" %*
+```
+## create alias phpunit
+<pre>alias phpunit="/drives/c/xampp/php/phpunit.bat"</pre>
+# download and config xdebug
+## PHP 7.1.x: https://xdebug.org/files/php_xdebug-2.5.5-7.1-vc14.dll
+## Copy the file +php_xdebug-2.5.5-7.1-vc14.dll+ to: _C:\xampp\php\ext_
+# thay đổi config php
+_*php.ini*_
+```diff
+- ;output_buffering = 
++ output_buffering = Off
++ [XDebug]
++ zend_extension = "c:\xampp\php\ext\php_xdebug-2.5.5-7.1-vc14.dll"
++ xdebug.remote_autostart = 1
++ xdebug.profiler_append = 0
++ xdebug.profiler_enable = 0
++ xdebug.profiler_enable_trigger = 0
++ xdebug.profiler_output_dir = "c:\xampp\tmp"
++ ;xdebug.profiler_output_name = "cachegrind.out.%t-%s"
++ xdebug.remote_enable = 1
++ xdebug.remote_handler = "dbgp"
++ xdebug.remote_host = "127.0.0.1"
++ xdebug.remote_log = "c:\xampp\tmp\xdebug.txt"
++ xdebug.remote_port = 9000
++ xdebug.trace_output_dir = "c:\xampp\tmp"
++ ;36000 = 10h
++ xdebug.remote_cookie_expire_time = 36000
+```
+# Stop/Start Apache
+# download and install *_ci-phpunit-test_* for codeigniter
+## download https://github.com/kenjis/ci-phpunit-test/releases/tag/v0.16.1
+## extract and copy folder application/tests into _c\xampp\htdocs\kizuna\application\_
+## edit config
+_*application/test/Bootstrap.php*_
+```diff
+- define('ENVIRONMENT', 'testing');
++ define('ENVIRONMENT', 'local');
++ case 'local':
+case 'testing':
+```
+_*application/libraries/session/MY_Session.php*_
+```diff
++ if (ENVIRONMENT != 'local')
++ {
+	throw new AppException('Session: Initialization under CLI aborted.');
++ }
+...
++ if (ENVIRONMENT != 'local')
++ {
+	throw new AppException(sprintf(AppErrorConstants::PARAMS_INVALID, 'driver', $this->_driver));
++ }
+```
+# run command 
+<pre>cd \drives\c\xampp\htdocs\kizuna\application\tests
+phpunit --stderr libraries/logic/app/user/LogicMyPage_test.php
